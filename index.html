@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Полная оптимизация ПК для игр | Буст FPS, отключение лагов, настройка Windows</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: linear-gradient(145deg, #0a0c18 0%, #0f1225 100%);
+            font-family: 'Inter', system-ui, sans-serif;
+            color: #eef2ff;
+            line-height: 1.5;
+            padding: 2rem 1rem;
+        }
+
+        .container {
+            max-width: 1300px;
+            margin: 0 auto;
+        }
+
+        .hero {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .hero-badge {
+            background: rgba(0, 200, 255, 0.15);
+            border: 1px solid #00ccff;
+            border-radius: 60px;
+            padding: 0.3rem 1.2rem;
+            font-size: 0.8rem;
+            display: inline-block;
+            margin-bottom: 1rem;
+            color: #66ddff;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            background: linear-gradient(135deg, #fff, #00ccff);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+            margin-bottom: 0.5rem;
+        }
+
+        .sub {
+            color: #9aa5cf;
+            font-size: 1rem;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .card {
+            background: rgba(18, 22, 45, 0.75);
+            backdrop-filter: blur(5px);
+            border: 1px solid #2a2f50;
+            border-radius: 1.5rem;
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+            transition: 0.2s;
+        }
+
+        .card:hover {
+            border-color: #00ccff;
+        }
+
+        .card h2 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            border-left: 4px solid #00ccff;
+            padding-left: 1rem;
+        }
+
+        .card h3 {
+            font-size: 1.2rem;
+            margin: 1rem 0 0.5rem;
+            color: #77ddff;
+        }
+
+        .step-list {
+            list-style: none;
+            counter-reset: step;
+            padding-left: 0;
+        }
+
+        .step-list li {
+            counter-increment: step;
+            margin-bottom: 0.8rem;
+            padding-left: 1.8rem;
+            position: relative;
+        }
+
+        .step-list li::before {
+            content: counter(step);
+            background: #00ccff;
+            width: 22px;
+            height: 22px;
+            border-radius: 30px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.7rem;
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+            top: 0;
+        }
+
+        .code-block {
+            background: #070b16;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.85rem;
+            padding: 1rem;
+            border-radius: 1rem;
+            overflow-x: auto;
+            margin: 1rem 0;
+            border-left: 3px solid #00ccff;
+        }
+
+        .warning {
+            background: rgba(0, 200, 255, 0.1);
+            border-left: 4px solid #00ccff;
+            padding: 1rem;
+            border-radius: 1rem;
+            margin: 1rem 0;
+        }
+
+        .grid-2 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1rem;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: #0a0e1c;
+            border-radius: 1rem;
+            overflow: hidden;
+            margin: 1rem 0;
+        }
+
+        th, td {
+            padding: 0.7rem;
+            text-align: left;
+            border-bottom: 1px solid #23294a;
+        }
+
+        th {
+            background: #00ccff;
+            color: #0a0c18;
+            font-weight: 600;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 2rem;
+            font-size: 0.75rem;
+            color: #6a7199;
+        }
+
+        .download-btn {
+            display: inline-block;
+            background: #00ccff;
+            color: #0a0c18;
+            padding: 0.6rem 1.2rem;
+            border-radius: 40px;
+            text-decoration: none;
+            font-weight: 700;
+            margin-top: 0.5rem;
+            transition: 0.2s;
+        }
+
+        .download-btn:hover {
+            background: #33ddff;
+            transform: scale(1.02);
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="hero">
+        <div class="hero-badge">⚡ МАКСИМАЛЬНЫЙ FPS | ОПТИМИЗАЦИЯ ПК ⚡</div>
+        <h1>Полная оптимизация Windows для игр</h1>
+        <div class="sub">Пошаговое руководство для увеличения FPS, снижения задержек и устранения лагов. Подходит для слабых и мощных ПК.</div>
+    </div>
+
+    <div class="card">
+        <h2>🎯 Оглавление</h2>
+        <div class="grid-2">
+            <div>
+                <ul style="margin-left: 1.2rem;">
+                    <li>1. Настройки электропитания</li>
+                    <li>2. Отключение ненужных служб</li>
+                    <li>3. Настройки графики Windows</li>
+                    <li>4. Отключение Xbox Game Bar и DVR</li>
+                    <li>5. Настройка визуальных эффектов</li>
+                </ul>
+            </div>
+            <div>
+                <ul style="margin-left: 1.2rem;">
+                    <li>6. Настройки реестра для низкой задержки</li>
+                    <li>7. Отключение телеметрии и фоновых приложений</li>
+                    <li>8. Настройки NVIDIA / AMD</li>
+                    <li>9. Параметры запуска игр (Steam)</li>
+                    <li>10. Готовый .bat файл (нажми и оптимизируй)</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- 1. Электропитание -->
+    <div class="card">
+        <h2>🔋 1. Настройки электропитания</h2>
+        <ul class="step-list">
+            <li>Открой <strong>Панель управления → Электропитание</strong> (или нажми Win+R, введите <code>powercfg.cpl</code>).</li>
+            <li>Выбери схему <strong>«Высокая производительность»</strong>. Если её нет — нажми «Показать дополнительные схемы».</li>
+            <li>Нажми «Настройка схемы электропитания» → «Изменить дополнительные параметры».</li>
+            <li>Найди <strong>«Управление питанием процессора»</strong> → «Минимальное состояние процессора» → поставь <strong>100%</strong>.</li>
+            <li>«Максимальное состояние процессора» → <strong>100%</strong>.</li>
+            <li>В разделе <strong>«Связь при использовании батареи»</strong> → выбери «Отключить» (для ноутбуков).</li>
+        </ul>
+        <div class="warning">
+            💡 <strong>Для ноутбуков:</strong> Обязательно отключи энергосбережение USB и PCI Express в дополнительных параметрах.
+        </div>
+    </div>
+
+    <!-- 2. Отключение служб -->
+    <div class="card">
+        <h2>🛑 2. Отключение ненужных служб Windows</h2>
+        <ul class="step-list">
+            <li>Нажми <code>Win+R</code> → введи <code>services.msc</code> → Enter.</li>
+            <li>Найди и отключи следующие службы (правой кнопкой → Свойства → Тип запуска: «Отключена»):
+                <ul style="margin-left: 2rem; margin-top: 0.5rem;">
+                    <li><strong>Print Spooler</strong> (если нет принтера)</li>
+                    <li><strong>Windows Search</strong> (индексация файлов)</li>
+                    <li><strong>Xbox Live Save, Xbox Live Networking, Xbox Live Auth Manager</strong></li>
+                    <li><strong>Connected User Experiences and Telemetry</strong> (DiagTrack)</li>
+                    <li><strong>SysMain</strong> (Superfetch)</li>
+                    <li><strong>Windows Update</strong> (отключай только если обновляешься вручную)</li>
+                    <li><strong>Windows Error Reporting Service</strong></li>
+                </ul>
+            </li>
+            <li>После отключения перезагрузи ПК.</li>
+        </ul>
+        <div class="warning">
+            ⚠️ Не отключай службы, если не знаешь, за что они отвечают. В списке только безопасные.
+        </div>
+    </div>
+
+    <!-- 3. Графика Windows -->
+    <div class="card">
+        <h2>🎮 3. Настройки графики Windows</h2>
+        <ul class="step-list">
+            <li>Открой <strong>Параметры → Система → Экран → Графика</strong> (или Win+R → <code>ms-settings:display-advancedgraphics</code>).</li>
+            <li>Включи <strong>«Оптимизация графики для оконных игр»</strong>.</li>
+            <li>Нажми <strong>«Изменить параметры графики по умолчанию»</strong> → включи <strong>«Планирование графического процессора с аппаратным ускорением»</strong> (HAGS).</li>
+            <li>Добавь свою игру в список → выбери <strong>«Высокая производительность»</strong>.</li>
+        </ul>
+        <div class="code-block">
+Пример добавления CS2:
+1. Нажми «Обзор», найди cs2.exe
+2. Выбери «Высокая производительность» → сохранить
+        </div>
+    </div>
+
+    <!-- 4. Отключение Xbox Game Bar -->
+    <div class="card">
+        <h2>🎮 4. Отключение Xbox Game Bar и Game DVR</h2>
+        <ul class="step-list">
+            <li>Открой <strong>Параметры → Игры → Xbox Game Bar</strong> → отключи «Открывать Xbox Game Bar с помощью кнопки на геймпаде».</li>
+            <li>Перейди в <strong>«Записи»</strong> → отключи <strong>«Записывать в фоновом режиме»</strong>.</li>
+            <li>Найди в реестре (<code>Win+R → regedit</code>) путь:
+                <code>HKEY_CURRENT_USER\System\GameConfigStore</code>
+                → создай параметр DWORD <code>GameDVR_Enabled</code> = <strong>0</strong>.
+            </li>
+            <li>Там же создай <code>GameDVR_FSEBehaviorMode</code> = <strong>2</strong> (отключает оптимизацию полноэкранного режима).</li>
+        </ul>
+        <div class="warning">
+            💡 Xbox Game Bar съедает до 10% производительности в играх — его отключение обязательно.
+        </div>
+    </div>
+
+    <!-- 5. Визуальные эффекты -->
+    <div class="card">
+        <h2>✨ 5. Настройки визуальных эффектов</h2>
+        <ul class="step-list">
+            <li>Нажми <code>Win+R</code> → введи <code>sysdm.cpl</code> → вкладка «Дополнительно» → «Быстродействие» → «Параметры».</li>
+            <li>Выбери <strong>«Обеспечить наилучшее быстродействие»</strong> (отключает все анимации).</li>
+            <li>Либо отключи вручную:
+                <ul style="margin-left: 2rem;">
+                    <li>Анимация окон и меню</li>
+                    <li>Прозрачность</li>
+                    <li>Тени значков</li>
+                    <li>Плавная прокрутка</li>
+                    <li>Эффекты исчезновения/появления</li>
+                </ul>
+            </li>
+            <li>Нажми «Применить» → «ОК».</li>
+        </ul>
+    </div>
+
+    <!-- 6. Реестр для низкой задержки -->
+    <div class="card">
+        <h2>⚡ 6. Настройки реестра для снижения задержки (input lag)</h2>
+        <div class="code-block">
+; Скопируй этот текст в блокнот, сохрани как "optimize.reg", запусти от имени администратора
+
+Windows Registry Editor Version 5.00
+
+; Отключение энергосбережения USB
+[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\usb]
+"DisableSelectiveSuspend"=dword:00000001
+
+; Отключение ускорения мыши
+[HKEY_CURRENT_USER\Control Panel\Mouse]
+"SmoothMouseXCurve"=hex:00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00
+"SmoothMouseYCurve"=hex:00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00
+
+; Приоритет фоновых приложений (0=игры в приоритете)
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Multimedia\SystemProfile]
+"SystemResponsiveness"=dword:00000000
+
+; Отключение Nagle (снижает пинг в онлайн-играх)
+[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\Tcpip\Parameters\Interfaces]
+; Выполни команду в PowerShell от админа:
+; Get-NetAdapter | Enable-NetAdapter -ChecksumOffload $false ; Disable-NetAdapterPowerManagement
+        </div>
+        <div class="warning">
+            💡 <strong>ВАЖНО:</strong> После изменения реестра перезагрузи компьютер. Создай точку восстановления перед изменениями.
+        </div>
+    </div>
+
+    <!-- 7. Отключение телеметрии -->
+    <div class="card">
+        <h2>🕵️ 7. Отключение телеметрии и фоновых приложений</h2>
+        <ul class="step-list">
+            <li>Открой <strong>Параметры → Конфиденциальность и безопасность</strong> → отключи всё, что связано с отправкой диагностических данных.</li>
+            <li>В <strong>«Фоновые приложения»</strong> → отключи разрешение запуска в фоне (или отключай вручную каждое приложение).</li>
+            <li>Запусти <code>Win+R → gpedit.msc</code> (если Windows Pro/Enterprise):
+                <ul style="margin-left: 2rem;">
+                    <li>Конфигурация компьютера → Административные шаблоны → Компоненты Windows → Сбор данных → отключи «Разрешить телеметрию».</li>
+                </ul>
+            </li>
+        </ul>
+    </div>
+
+    <!-- 8. NVIDIA / AMD -->
+    <div class="card">
+        <h2>🎬 8. Настройки видеокарты</h2>
+        <h3>🟢 Для NVIDIA (Панель управления NVIDIA)</h3>
+        <ul class="step-list">
+            <li>3D-настройки → «Настройка параметров 3D»:
+                <ul><li>Фоновая подсветка — Отключена</li>
+                <li>Вертикальная синхронизация (VSync) — Отключена</li>
+                <li>Максимальное количество предварительных кадров — 1</li>
+                <li>Режим управления энергопотреблением — Максимальная производительность</li>
+                <li>Сглаживание — Отключено</li>
+                <li>Фильтрация текстур — Высокая производительность</li>
+                <li>Технология NVIDIA Reflex — Включена + Буст</li></ul>
+            </li>
+            <li>«Регулировка размера изображения» → Full-screen → GPU → масштабирование отключает.</li>
+        </ul>
+        <h3 style="margin-top: 1rem;">🔴 Для AMD (Adrenalin)</h3>
+        <ul>
+            <li>«Игры» → «Графика» → Radeon Anti-Lag → Включен, Radeon Chill → Выключен.</li>
+            <li>Ждущий режим — Выключен, Тесселяция — Оптимизирована.</li>
+        </ul>
+    </div>
+
+    <!-- 9. Параметры запуска игр -->
+    <div class="card">
+        <h2>🚀 9. Параметры запуска в Steam (увеличивают FPS)</h2>
+        <div class="code-block">
+Пример для CS2 / PUBG / Apex Legends:
+-novid -nojoy -high +fps_max 0 +cl_forcepreload 1 -softparticlesdefaultoff -limitvsconst -forcenovsync
+
+Для других игр:
+-high -threads 8 (по числу ядер процессора) -USEALLAVAILABLECORES
+        </div>
+        <ul class="step-list">
+            <li>Открой библиотеку Steam → игра → Свойства → «Общие» → «Параметры запуска».</li>
+            <li>Вставь команды выше.</li>
+        </ul>
+    </div>
+
+    <!-- 10. Готовый .bat файл -->
+    <div class="card">
+        <h2>⚡ 10. Готовый .bat файл — оптимизация в один клик</h2>
+        <div class="code-block" id="bat-content">
+@echo off
+title Windows Game Optimizer
+echo === ОПТИМИЗАЦИЯ WINDOWS ДЛЯ ИГР ===
+echo Останавливаем ненужные службы...
+net stop SysMain /y
+net stop DiagTrack /y
+net stop WSearch /y
+echo Очищаем временные файлы...
+del /q /f /s %TEMP%\*
+echo Устанавливаем приоритет высокого быстродействия...
+powercfg -setactive 8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c
+echo Отключаем индексацию дисков...
+fsutil behavior set disablelastaccess 1
+echo Готово! Перезагрузите ПК для полного эффекта.
+pause
+        </div>
+        <a class="download-btn" id="downloadBat">📥 Скачать optimize.bat (запустить от имени администратора)</a>
+        <div class="warning">
+            💡 Сохраните файл на рабочий стол, нажмите правой кнопкой → «Запуск от имени администратора».
+        </div>
+    </div>
+
+    <!-- FAQ -->
+    <div class="card">
+        <h2>❓ Частые вопросы и решения проблем</h2>
+        <div class="grid-2">
+            <div>
+                <p><strong>После оптимизации пропал звук?</strong><br>Проверь службу «Windows Audio» — она должна быть включена.</p>
+                <p><strong>FPS не увеличился?</strong><br>Обнови драйверы видеокарты, проверь температуру CPU/GPU.</p>
+            </div>
+            <div>
+                <p><strong>ПК стал медленно загружаться?</strong><br>Отключи лишние приложения в автозагрузке (Диспетчер задач → Автозагрузка).</p>
+                <p><strong>Игры вылетают?</strong><br>Увеличь файл подкачки (Win+Pause → Дополнительные параметры → Быстродействие → Виртуальная память).</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        ⚡ Полный гайд по оптимизации Windows для игр. Следуй инструкциям шаг за шагом — и получишь максимальный FPS и минимальную задержку.
+    </footer>
+</div>
+
+<script>
+    document.getElementById('downloadBat').addEventListener('click', function(e) {
+        const batContent = document.getElementById('bat-content').innerText;
+        const blob = new Blob([batContent], { type: 'text/plain' });
+        const link = document.createElement('a');
+        link.href = URL.createObjectURL(blob);
+        link.download = 'optimize.bat';
+        link.click();
+        URL.revokeObjectURL(link.href);
+    });
+</script>
+</body>
+</html>
